@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Install cross-compilation tools
-        uses: taiki-e/setup-cross-toolchain-action@12b7ad4acfa95a1476779d6c06699b96ec1691f8 # v1.42.0
+        uses: taiki-e/setup-cross-toolchain-action@badc3f6f9c8610857f621ec458a1507c54bf4484 # v1.44.1
         with:
           target: ${{ matrix.target }}
           runner: none # Skip installation of cross-testing related tools because we only do cross-compilation.
